@@ -84,11 +84,12 @@ Everything profiled for Remitian is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Remitian Tax Payment Events](https://apis.io/asyncapis/remitian/remitian-tax-payment-asyncapi/)
+- [Remitian Webhooks](https://apis.io/asyncapis/remitian/remitian-webhooks/)
 
 #### Event channels (1)
 
@@ -102,11 +103,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Remitian Agentic Access](https://apis.io/agentic-access/remitian/remitian-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/remitian/remitian-account/)
+- [AccountCreateRequest](https://apis.io/schemas/remitian/remitian-account-create-request/)
+- [AuditLogEntry](https://apis.io/schemas/remitian/remitian-audit-log-entry/)
+- [Jurisdiction](https://apis.io/schemas/remitian/remitian-jurisdiction/)
+- [Pagination](https://apis.io/schemas/remitian/remitian-pagination/)
 - [Remitian Tax Payment](https://apis.io/schemas/remitian/remitian-payment/)
+- [PaymentInitiationRequest](https://apis.io/schemas/remitian/remitian-payment-initiation-request/)
+- [ValidationResult](https://apis.io/schemas/remitian/remitian-validation-result/)
+- [WebhookSubscription](https://apis.io/schemas/remitian/remitian-webhook-subscription/)
+- [WebhookSubscriptionRequest](https://apis.io/schemas/remitian/remitian-webhook-subscription-request/)
 
 #### JSON Structure (1)
 
@@ -183,23 +193,28 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://remitian.com)
-- [Documentation](https://remitian.com/integrations/integrate-remitian)
+- [Getting started](https://remitian.com/developers/getting-started/)
+- [API reference](https://docs.remitian.com/api-reference/index)
+- [Support](https://help.remitian.com/)
 - [Blog](https://remitian.com/blog/)
+- [Trust centre](https://trust.remitian.com/)
+- [Terms of service](https://app.remitian.com/terms-of-service)
+- [Privacy policy](https://app.remitian.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 29.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 74.1 |
-| Contract quality | 62.9 |
+| Discoverability | 75.0 |
+| Contract quality | 65.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 26.5** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -210,9 +225,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -222,8 +237,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/remitian/](https://apis.io/providers/remitian/).
 
